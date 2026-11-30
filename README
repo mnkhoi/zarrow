@@ -1,0 +1,10 @@
+# Zarrow - a fun Apache Arrow implementation
+
+This is just a toy implementation of apache arrow aiming to learn zig and apache arrow (big data stuff) at the same time
+
+## Goal
+- [] Have a basic working set of Apache Arrow
+- [] IPC working
+- [] Good error handling somehow
+- [] Learn zig and its philosophy
+
