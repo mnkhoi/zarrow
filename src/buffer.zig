@@ -3,7 +3,7 @@ const std = @import("std");
 
 const Buffer = struct {
     size: usize,
-    data: []align(64) u8 = &.{},
+    data: []align(64) const u8 = &.{},
 
     pub fn init(allocator: std.mem.Allocator, cap: usize) !Buffer {
         const mem = try allocator.alignedAlloc(u8, 64, cap);
